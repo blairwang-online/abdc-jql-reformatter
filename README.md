@@ -4,7 +4,7 @@
 
 Once every few years, the **Australian Business Deans Council (ABDC)** publishes its **Journal Quality List (JQL)**. This is a list of academic journals according to its rank:
 
-- A* ("A star") - top tier
+- A* ("A star") - top tier ⭐️
 - A
 - B
 - C
@@ -13,9 +13,8 @@ The list is very important for helping Business School academics (research fello
 
 The ABDC officially publishes their list as an Excel workbook on their website: see https://abdc.edu.au/abdc-journal-quality-list/ and refer to the _"ABDC Journal Quality List (xls file, includes 2025, 2019, 2016, 2013 and 2010 lists: see corresponding sheets)"_ in the Downloads section. This format is quite useful but what could be even more useful is the same information in some other formats:
 
-1) A single web page format, which can be bookmarked in a web browser, and quickly searched and filtered.
-
-2) A CSV file, for use in other applications.
+1. A single web page format, which can be bookmarked in a web browser, and quickly searched and filtered.
+2. A CSV file, for use in other applications.
 
 ## Usage
 
